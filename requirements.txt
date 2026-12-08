@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+sentence-transformers
+scikit-learn
+numpy
+python-dotenv
+requests
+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
